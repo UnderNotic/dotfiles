@@ -171,6 +171,7 @@ cask "localsend"
 cask "keka"
 cask "bloom"
 cask "todoist-app"
+brew "pdfcraft"
 
 ###############################
 #  BROWSING                   #
